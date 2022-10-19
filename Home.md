@@ -2,10 +2,10 @@ Welcome to the eBeez wiki!
 
 Groupes :
 <br>
-https://github.com/QMargis/eBeez/wiki/Data
+https://github.com/QMargis/eBeez/wiki/Electronique
 <br>
 https://github.com/QMargis/eBeez/wiki/Mécanique
 <br>
 https://github.com/QMargis/eBeez/wiki/Energies
 <br>
-https://github.com/QMargis/eBeez/wiki/Electronique
+https://github.com/QMargis/eBeez/wiki/Data
