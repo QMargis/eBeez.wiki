@@ -17,26 +17,23 @@
 * Vers Data<br />
 -->Identifiants
 -->Format de données<br />
+
 https://github.com/QMargis/eBeez/wiki/Energies<br />
 * Vers Mécanique<br />
 -->Encombrement<br />
 -->Antenne?<br />
-<br />
 *   Vers Energies<br />
 -->Consommation<br />
-<br />
 *    Vers Data<br />
 -->Identifiants
 -->Format de données<br />
-<br />
+
 https://github.com/QMargis/eBeez/wiki/Data
 *    Vers Mécanique<br />
 -->Encombrement<br>
 -->Antenne?<br />
-<br />
 *   Vers Energies<br />
 -->Consommation<br />
-<br />
 *   Vers Data<br />
 -->Identifiants<br />
 -->Format de données<br />
