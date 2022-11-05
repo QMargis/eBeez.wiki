@@ -8,21 +8,17 @@
 -->Identifiants<br />
 -->Format de données<br />
 
-<br /> 
 [https://github.com/QMargis/eBeez/wiki/Mécanique](https://github.com/QMargis/eBeez/wiki/M%C3%A9canique)<br />
 * Vers Mécanique<br />
 -->Encombrement<br />
 -->Antenne?<br />
-<br />
-*    Vers Energies<br />
+* Vers Energies<br />
 -->Consommation<br />
-<br> 
-*   Vers Data<br />
+* Vers Data<br />
 -->Identifiants
 -->Format de données<br />
-<br />
-https://github.com/QMargis/eBeez/wiki/Energies
-*   Vers Mécanique<br />
+https://github.com/QMargis/eBeez/wiki/Energies<br />
+* Vers Mécanique<br />
 -->Encombrement<br />
 -->Antenne?<br />
 <br />
