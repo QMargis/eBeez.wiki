@@ -1,5 +1,12 @@
 # Réalisation électronique
 
+## Eléments du kit électronique
+ - Module ESP32, de préférence Firebeetle pour sa faible consommation
+ - Capteur de poids sur base HX711
+ - Capteur de température DS18B20
+ - Capteur de température / humidité / pression atmosphérique BME280
+ - INA226 pour acquérir de la donnée pendant la phase de développement
+
 Organisation des besoins et des fichiers :
 
 ## main.cpp :
